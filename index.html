@@ -6,53 +6,64 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
 <title>Verflechtungen – Netzwerke des Bauens auf Föhr</title>
-  <script type="module" crossorigin src="./assets/index-kZjuY6Qo.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CPjMvgjF.css">
+  <script type="module" crossorigin src="./assets/index-GGRW2-uz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-wwlEmmEI.css">
 </head>
-<body>
+<body data-seite="sammlung">
 <a class="sprung" href="#liste">Zu den Bildern springen</a>
 <a class="sprung" href="#index-titel">Zum Index springen</a>
 
-<!-- die eine feste Zeile: Titel, aktuelle Auswahl, Hinweis auf Beispieldaten -->
-<header class="kopf" id="kopf">
-  <h1><span class="titel">Verflechtungen</span><span class="unter"> Netzwerke des Bauens auf Föhr</span></h1>
-  <div class="auswahl" id="auswahl">
-    <h2 id="bilder-titel" tabindex="-1">Alle Bilder</h2>
-    <span id="bilder-zahl" class="zahl"></span>
-    <button id="aufheben" class="aufheben" type="button" aria-label="Auswahl aufheben" hidden>×</button>
-  </div>
-  <p class="hinweis" id="hinweis" hidden></p>
-</header>
-
-<main class="seite">
-  <section class="bilder" aria-labelledby="bilder-titel">
-    <p id="status" class="sr" aria-live="polite"></p>
-    <ol id="liste" class="liste" tabindex="-1"></ol>
+<!-- Aufbau wie etcetera: links der Fundus (Karte und Index), rechts die Sammlung (Bilder mit Begriffen) -->
+<main class="buehne" id="buehne">
+  <section class="fundus" id="fundus" aria-label="Fundus: Karte und Index">
+    <header class="kopf kopf-fundus" id="kopf">
+      <button class="stern" id="stern" type="button" aria-label="Netz zeigen" title="Netz"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 1v14M1.9 4.5l12.2 7M1.9 11.5l12.2-7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+      <h1>Verflechtungen <span class="unter">Netzwerke des Bauens auf Föhr</span></h1>
+      <div class="suche">
+        <label for="suche" class="sr">Im Index suchen</label>
+        <input id="suche" type="search" placeholder="suchen" autocomplete="off" spellcheck="false" enterkeyhint="search">
+      </div>
+    </header>
+    <div class="karte" aria-label="Karte"><div id="karte"></div></div>
+    <div class="index" aria-labelledby="index-titel">
+      <h2 id="index-titel" class="sr" tabindex="-1">Index</h2>
+      <p id="keine" class="keine" hidden>Kein Eintrag gefunden.</p>
+      <div id="gruppen"></div>
+    </div>
   </section>
 
-  <aside class="panel" id="panel" aria-label="Karte und Index">
-    <button class="griff" id="griff" type="button" aria-expanded="false" aria-controls="panel-inhalt">
-      <span class="griff-strich" aria-hidden="true"></span>
-      <span class="griff-text"><span>Karte und Index</span> <span id="griff-info" class="zahl"></span></span>
-    </button>
-    <div class="panel-inhalt" id="panel-inhalt">
-      <section class="karte" aria-label="Karte">
-        <div id="karte"></div>
-      </section>
-      <section class="index" aria-labelledby="index-titel">
-        <div class="index-kopf">
-          <h2 id="index-titel" tabindex="-1">Index</h2>
-          <div class="suche">
-            <label for="suche" class="sr">Im Index suchen</label>
-            <input id="suche" type="search" placeholder="Suchen" autocomplete="off" spellcheck="false" enterkeyhint="search">
-          </div>
-        </div>
-        <p id="keine" class="keine" hidden>Kein Eintrag gefunden.</p>
-        <div id="gruppen"></div>
-      </section>
+  <section class="sammlung" id="sammlung" aria-labelledby="bilder-titel">
+    <header class="kopf kopf-sammlung">
+      <div class="auswahl">
+        <h2 id="bilder-titel" tabindex="-1">Alle Bilder</h2>
+        <span id="bilder-zahl" class="zahl"></span>
+      </div>
+      <p class="hinweis" id="hinweis" hidden></p>
+      <button id="aufheben" class="aufheben" type="button" aria-label="Auswahl aufheben" hidden>×</button>
+    </header>
+    <p id="status" class="sr" aria-live="polite"></p>
+    <div class="sammlung-scroll" id="sammlung-scroll">
+      <ol id="liste" class="liste" tabindex="-1"></ol>
     </div>
-  </aside>
+  </section>
 </main>
+
+<!-- Netz: Bilder und Begriffe im Raum (Startansicht, über ✳ erreichbar) -->
+<div class="netz" id="netz" hidden>
+  <div class="netz-kopf">
+    <button class="stern an" id="stern-netz" type="button" aria-label="Zur Seite" title="Zur Seite"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 1v14M1.9 4.5l12.2 7M1.9 11.5l12.2-7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    <span class="netz-titel">Verflechtungen <span class="unter">Netzwerke des Bauens auf Föhr</span></span>
+    <button class="rahmen netz-weiter" id="netz-weiter" type="button">zur Seite</button>
+  </div>
+  <p class="netz-hinweis" id="netz-hinweis" aria-live="polite"></p>
+</div>
+
+<!-- nur Handy: zwischen Fundus und Sammlung wechseln (auch per Wischen) -->
+<nav class="seiten" aria-label="Seite">
+  <button type="button" class="punkt" data-seite="fundus" aria-label="Fundus: Karte und Index"></button>
+  <button type="button" class="punkt" data-seite="sammlung" aria-label="Sammlung: Bilder"></button>
+  <span class="seiten-zahl" id="seiten-zahl"></span>
+</nav>
 
 <dialog id="detail" aria-labelledby="detail-titel"></dialog>
 
