@@ -1,0 +1,821 @@
+{
+ "hinweis": "BEISPIELDATEN. Orte, Personen und alle Zuordnungen sind erfunden; Materialien grob nach Bildinhalt geschätzt.",
+ "beispiel": true,
+ "orte": {
+  "Wyk": [
+   3168,
+   2340
+  ],
+  "Wrixum": [
+   2904,
+   1901
+  ],
+  "Oevenum": [
+   2635,
+   1603
+  ],
+  "Midlum": [
+   2467,
+   1483
+  ],
+  "Alkersum": [
+   2251,
+   1723
+  ],
+  "Nieblum": [
+   1920,
+   2256
+  ],
+  "Borgsum": [
+   1315,
+   1932
+  ],
+  "Utersum": [
+   348,
+   1548
+  ],
+  "Dunsum": [
+   511,
+   1003
+  ],
+  "Süderende": [
+   1008,
+   1147
+  ],
+  "Oldsum": [
+   1248,
+   979
+  ]
+ },
+ "bilder": [
+  {
+   "nr": "001",
+   "thema": "Ankommen",
+   "ort": "Wyk",
+   "personen": [
+    "Person 01"
+   ],
+   "berufe": [
+    "Spediteur"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [
+    "Anhänger"
+   ],
+   "taetigkeiten": [
+    "liefern"
+   ],
+   "breite": 2500,
+   "hoehe": 1667
+  },
+  {
+   "nr": "002",
+   "thema": "Ankommen",
+   "ort": "Wyk",
+   "personen": [
+    "Person 02"
+   ],
+   "berufe": [
+    "Lkw-Fahrer"
+   ],
+   "materialien": [
+    "Ziegel",
+    "Holz"
+   ],
+   "werkzeuge": [
+    "Gabelstapler"
+   ],
+   "taetigkeiten": [
+    "liefern",
+    "lagern"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "003",
+   "thema": "Ankommen",
+   "ort": "Midlum",
+   "personen": [
+    "Person 03"
+   ],
+   "berufe": [
+    "Mischmeister"
+   ],
+   "materialien": [
+    "Beton",
+    "Kies"
+   ],
+   "werkzeuge": [
+    "Mischanlage"
+   ],
+   "taetigkeiten": [
+    "mischen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "004",
+   "thema": "Ankommen",
+   "ort": "Alkersum",
+   "personen": [
+    "Person 04"
+   ],
+   "berufe": [
+    "Straßenbauer"
+   ],
+   "materialien": [
+    "Erde",
+    "Stahl"
+   ],
+   "werkzeuge": [
+    "Schaufel"
+   ],
+   "taetigkeiten": [
+    "verlegen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "005",
+   "thema": "Ankommen",
+   "ort": "Wrixum",
+   "personen": [
+    "Person 05"
+   ],
+   "berufe": [
+    "Hausmeister"
+   ],
+   "materialien": [
+    "Stahl"
+   ],
+   "werkzeuge": [
+    "Bohrmaschine"
+   ],
+   "taetigkeiten": [
+    "lagern"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "006",
+   "thema": "Aufbauen",
+   "ort": "Nieblum",
+   "personen": [
+    "Person 06"
+   ],
+   "berufe": [
+    "Zimmerer"
+   ],
+   "materialien": [
+    "Holz"
+   ],
+   "werkzeuge": [
+    "Säge"
+   ],
+   "taetigkeiten": [
+    "richten"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "007",
+   "thema": "Aufbauen",
+   "ort": "Oevenum",
+   "personen": [
+    "Person 06"
+   ],
+   "berufe": [
+    "Bauingenieur"
+   ],
+   "materialien": [
+    "Beton",
+    "Stahl"
+   ],
+   "werkzeuge": [
+    "Gerüst"
+   ],
+   "taetigkeiten": [
+    "richten"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "008",
+   "thema": "Aufbauen",
+   "ort": "Süderende",
+   "personen": [
+    "Person 07"
+   ],
+   "berufe": [
+    "Zimmerermeister"
+   ],
+   "materialien": [
+    "Holz",
+    "Folie"
+   ],
+   "werkzeuge": [
+    "Wasserwaage"
+   ],
+   "taetigkeiten": [
+    "richten"
+   ],
+   "breite": 2500,
+   "hoehe": 1667
+  },
+  {
+   "nr": "009",
+   "thema": "Aufbauen",
+   "ort": "Borgsum",
+   "personen": [
+    "Person 08"
+   ],
+   "berufe": [
+    "Dachdecker"
+   ],
+   "materialien": [
+    "Ziegel"
+   ],
+   "werkzeuge": [
+    "Kelle"
+   ],
+   "taetigkeiten": [
+    "liefern",
+    "decken"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "010",
+   "thema": "Aufbauen",
+   "ort": "Oldsum",
+   "personen": [
+    "Person 09"
+   ],
+   "berufe": [
+    "Tischler"
+   ],
+   "materialien": [
+    "Holz"
+   ],
+   "werkzeuge": [
+    "Tacker"
+   ],
+   "taetigkeiten": [
+    "abkleben"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "011",
+   "thema": "Aufbauen",
+   "ort": "Utersum",
+   "personen": [
+    "Person 10"
+   ],
+   "berufe": [
+    "Gartenbauer"
+   ],
+   "materialien": [
+    "Holz"
+   ],
+   "werkzeuge": [
+    "Schaufel"
+   ],
+   "taetigkeiten": [
+    "pflanzen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "012",
+   "thema": "Bewahren",
+   "ort": "Oldsum",
+   "personen": [
+    "Person 11"
+   ],
+   "berufe": [
+    "Reetdachdeckermeister"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [
+    "Klopfbrett"
+   ],
+   "taetigkeiten": [
+    "lagern",
+    "decken"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "013",
+   "thema": "Bewahren",
+   "ort": "Dunsum",
+   "personen": [
+    "Person 11"
+   ],
+   "berufe": [
+    "Reetdachdeckermeister"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [
+    "Klopfbrett"
+   ],
+   "taetigkeiten": [
+    "decken"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "014",
+   "thema": "Ankommen",
+   "ort": "Wyk",
+   "personen": [
+    "Person 02"
+   ],
+   "berufe": [
+    "Lagerist"
+   ],
+   "materialien": [],
+   "werkzeuge": [
+    "Gabelstapler"
+   ],
+   "taetigkeiten": [
+    "lagern"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "015",
+   "thema": "Bewahren",
+   "ort": "Wrixum",
+   "personen": [
+    "Person 12"
+   ],
+   "berufe": [
+    "Steinbildhauermeister"
+   ],
+   "materialien": [
+    "Naturstein"
+   ],
+   "werkzeuge": [
+    "Meißel"
+   ],
+   "taetigkeiten": [
+    "schleifen"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "016",
+   "thema": "Bewahren",
+   "ort": "Midlum",
+   "personen": [
+    "Person 10"
+   ],
+   "berufe": [
+    "Gärtner"
+   ],
+   "materialien": [
+    "Grünschnitt"
+   ],
+   "werkzeuge": [
+    "Heckenschere"
+   ],
+   "taetigkeiten": [
+    "schneiden"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "017",
+   "thema": "Abreisen",
+   "ort": "Wyk",
+   "personen": [
+    "Person 02"
+   ],
+   "berufe": [
+    "Lkw-Fahrer"
+   ],
+   "materialien": [
+    "Kunststoff"
+   ],
+   "werkzeuge": [
+    "Greifer"
+   ],
+   "taetigkeiten": [
+    "entsorgen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "018",
+   "thema": "Abreisen",
+   "ort": "Süderende",
+   "personen": [
+    "Person 11"
+   ],
+   "berufe": [
+    "Reetdachdeckermeister"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [
+    "Messer"
+   ],
+   "taetigkeiten": [
+    "abtragen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "019",
+   "thema": "Abreisen",
+   "ort": "Alkersum",
+   "personen": [
+    "Person 07"
+   ],
+   "berufe": [
+    "Zimmerermeister"
+   ],
+   "materialien": [
+    "Holz",
+    "Reet"
+   ],
+   "werkzeuge": [
+    "Brecheisen"
+   ],
+   "taetigkeiten": [
+    "abtragen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "020",
+   "thema": "Ankommen",
+   "ort": "Wyk",
+   "personen": [
+    "Person 02"
+   ],
+   "berufe": [
+    "Lagerist"
+   ],
+   "materialien": [
+    "Kalksandstein",
+    "Folie"
+   ],
+   "werkzeuge": [
+    "Palette"
+   ],
+   "taetigkeiten": [
+    "lagern",
+    "liefern"
+   ],
+   "breite": 1667,
+   "hoehe": 2500
+  },
+  {
+   "nr": "021",
+   "thema": "Ankommen",
+   "ort": "Wyk",
+   "personen": [],
+   "berufe": [],
+   "materialien": [],
+   "werkzeuge": [
+    "Fähre"
+   ],
+   "taetigkeiten": [
+    "übersetzen"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "022",
+   "thema": "Ankommen",
+   "ort": "Alkersum",
+   "personen": [
+    "Person 04"
+   ],
+   "berufe": [
+    "Straßenbauer"
+   ],
+   "materialien": [
+    "Erde"
+   ],
+   "werkzeuge": [],
+   "taetigkeiten": [
+    "verlegen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "023",
+   "thema": "Aufbauen",
+   "ort": "Nieblum",
+   "personen": [
+    "Person 06"
+   ],
+   "berufe": [
+    "Zimmerer"
+   ],
+   "materialien": [
+    "Holz"
+   ],
+   "werkzeuge": [
+    "Leiter"
+   ],
+   "taetigkeiten": [
+    "richten"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "024",
+   "thema": "Aufbauen",
+   "ort": "Süderende",
+   "personen": [
+    "Person 07"
+   ],
+   "berufe": [
+    "Zimmerermeister"
+   ],
+   "materialien": [
+    "Holz"
+   ],
+   "werkzeuge": [],
+   "taetigkeiten": [
+    "richten"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "025",
+   "thema": "Aufbauen",
+   "ort": "Oevenum",
+   "personen": [
+    "Person 13"
+   ],
+   "berufe": [
+    "Maurer"
+   ],
+   "materialien": [
+    "Kalksandstein"
+   ],
+   "werkzeuge": [
+    "Leiter",
+    "Stütze"
+   ],
+   "taetigkeiten": [
+    "mauern"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "026",
+   "thema": "Aufbauen",
+   "ort": "Borgsum",
+   "personen": [
+    "Person 09"
+   ],
+   "berufe": [
+    "Tischler"
+   ],
+   "materialien": [
+    "Holz",
+    "Folie"
+   ],
+   "werkzeuge": [],
+   "taetigkeiten": [
+    "abkleben"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "027",
+   "thema": "Aufbauen",
+   "ort": "Utersum",
+   "personen": [
+    "Person 14"
+   ],
+   "berufe": [
+    "Tiefbauer"
+   ],
+   "materialien": [
+    "Erde",
+    "Kabel"
+   ],
+   "werkzeuge": [
+    "Hammer"
+   ],
+   "taetigkeiten": [
+    "verlegen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "028",
+   "thema": "Bewahren",
+   "ort": "Oldsum",
+   "personen": [
+    "Person 11"
+   ],
+   "berufe": [
+    "Reetdachdeckermeister"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [],
+   "taetigkeiten": [
+    "decken"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "029",
+   "thema": "Bewahren",
+   "ort": "Wrixum",
+   "personen": [
+    "Person 15"
+   ],
+   "berufe": [
+    "Ofensetzer"
+   ],
+   "materialien": [
+    "Kacheln"
+   ],
+   "werkzeuge": [
+    "Plan"
+   ],
+   "taetigkeiten": [
+    "reparieren"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "030",
+   "thema": "Bewahren",
+   "ort": "Wyk",
+   "personen": [
+    "Person 16"
+   ],
+   "berufe": [
+    "Reinigungskraft"
+   ],
+   "materialien": [
+    "Kunststoff"
+   ],
+   "werkzeuge": [
+    "Sprühflasche"
+   ],
+   "taetigkeiten": [
+    "reinigen"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "031",
+   "thema": "Bewahren",
+   "ort": "Dunsum",
+   "personen": [
+    "Person 11"
+   ],
+   "berufe": [
+    "Reetdachdeckermeister"
+   ],
+   "materialien": [
+    "Reet",
+    "Ziegel"
+   ],
+   "werkzeuge": [
+    "Leiter"
+   ],
+   "taetigkeiten": [
+    "lagern"
+   ],
+   "breite": 2500,
+   "hoehe": 1667
+  },
+  {
+   "nr": "032",
+   "thema": "Bewahren",
+   "ort": "Midlum",
+   "personen": [
+    "Person 11"
+   ],
+   "berufe": [
+    "Reetdachdeckermeister"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [],
+   "taetigkeiten": [
+    "lagern"
+   ],
+   "breite": 1875,
+   "hoehe": 2500
+  },
+  {
+   "nr": "033",
+   "thema": "Abreisen",
+   "ort": "Süderende",
+   "personen": [
+    "Person 07"
+   ],
+   "berufe": [
+    "Zimmerermeister"
+   ],
+   "materialien": [
+    "Kacheln",
+    "Ziegel",
+    "Holz"
+   ],
+   "werkzeuge": [],
+   "taetigkeiten": [
+    "abtragen"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "034",
+   "thema": "Abreisen",
+   "ort": "Alkersum",
+   "personen": [
+    "Person 17"
+   ],
+   "berufe": [
+    "Baggerfahrer"
+   ],
+   "materialien": [
+    "Reet"
+   ],
+   "werkzeuge": [
+    "Bagger",
+    "Container"
+   ],
+   "taetigkeiten": [
+    "abtragen"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  },
+  {
+   "nr": "035",
+   "thema": "Abreisen",
+   "ort": "Midlum",
+   "personen": [
+    "Person 05"
+   ],
+   "berufe": [
+    "Hausmeister"
+   ],
+   "materialien": [
+    "Stahl",
+    "Kunststoff"
+   ],
+   "werkzeuge": [
+    "Rüttelplatte"
+   ],
+   "taetigkeiten": [
+    "lagern"
+   ],
+   "breite": 2500,
+   "hoehe": 1875
+  }
+ ]
+}

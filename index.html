@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<title>Verflechtungen – Netzwerke des Bauens auf Föhr</title>
+  <script type="module" crossorigin src="./assets/index-kZjuY6Qo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CPjMvgjF.css">
+</head>
+<body>
+<a class="sprung" href="#liste">Zu den Bildern springen</a>
+<a class="sprung" href="#index-titel">Zum Index springen</a>
+
+<!-- die eine feste Zeile: Titel, aktuelle Auswahl, Hinweis auf Beispieldaten -->
+<header class="kopf" id="kopf">
+  <h1><span class="titel">Verflechtungen</span><span class="unter"> Netzwerke des Bauens auf Föhr</span></h1>
+  <div class="auswahl" id="auswahl">
+    <h2 id="bilder-titel" tabindex="-1">Alle Bilder</h2>
+    <span id="bilder-zahl" class="zahl"></span>
+    <button id="aufheben" class="aufheben" type="button" aria-label="Auswahl aufheben" hidden>×</button>
+  </div>
+  <p class="hinweis" id="hinweis" hidden></p>
+</header>
+
+<main class="seite">
+  <section class="bilder" aria-labelledby="bilder-titel">
+    <p id="status" class="sr" aria-live="polite"></p>
+    <ol id="liste" class="liste" tabindex="-1"></ol>
+  </section>
+
+  <aside class="panel" id="panel" aria-label="Karte und Index">
+    <button class="griff" id="griff" type="button" aria-expanded="false" aria-controls="panel-inhalt">
+      <span class="griff-strich" aria-hidden="true"></span>
+      <span class="griff-text"><span>Karte und Index</span> <span id="griff-info" class="zahl"></span></span>
+    </button>
+    <div class="panel-inhalt" id="panel-inhalt">
+      <section class="karte" aria-label="Karte">
+        <div id="karte"></div>
+      </section>
+      <section class="index" aria-labelledby="index-titel">
+        <div class="index-kopf">
+          <h2 id="index-titel" tabindex="-1">Index</h2>
+          <div class="suche">
+            <label for="suche" class="sr">Im Index suchen</label>
+            <input id="suche" type="search" placeholder="Suchen" autocomplete="off" spellcheck="false" enterkeyhint="search">
+          </div>
+        </div>
+        <p id="keine" class="keine" hidden>Kein Eintrag gefunden.</p>
+        <div id="gruppen"></div>
+      </section>
+    </div>
+  </aside>
+</main>
+
+<dialog id="detail" aria-labelledby="detail-titel"></dialog>
+
+<noscript><p class="fehler">Bilder, Index und Karte brauchen JavaScript.</p></noscript>
+</body>
+</html>
